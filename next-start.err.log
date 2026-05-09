@@ -1,0 +1,8 @@
+AggregateError: 
+    at async r (C:\Users\P007\Desktop\new\.next\server\chunks\[root-of-the-server]__ec6212fc._.js:1:2090)
+    at async Module.c (C:\Users\P007\Desktop\new\.next\server\chunks\[root-of-the-server]__ec6212fc._.js:51:773)
+    at async s (C:\Users\P007\Desktop\new\.next\server\chunks\[root-of-the-server]__ec6212fc._.js:51:2076)
+    at async u (C:\Users\P007\Desktop\new\.next\server\chunks\[root-of-the-server]__ec6212fc._.js:51:3038)
+    at async u (C:\Users\P007\Desktop\new\.next\server\chunks\[root-of-the-server]__0542f16e._.js:51:7332) {
+  code: 'ECONNREFUSED'
+}

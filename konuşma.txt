@@ -1,0 +1,66 @@
+Harika, bu proje için 3 kişilik net bir sunum planı yapalım.
+
+1) 3’e Bölünmüş Görev Dağılımı
+Mehmet: Proje özeti + Frontend (UI/UX, sayfa akışı, form ve liste ekranı)
+Emre: Backend (Next.js API Routes, katmanlı mimari, endpoint akışı)
+İbrahim: Database (PostgreSQL bağlantısı, tablo yapısı, veri akışı, canlı test)
+2) Sunum Akışı (8-10 dk)
+Mehmet (2.5 dk)
+Emre (3 dk)
+İbrahim (2.5 dk)
+Birlikte kısa canlı demo (1-2 dk)
+3) Konuşma Metinleri
+Mehmet (Frontend)
+“Merhaba, biz CargoLink projesini modern full-stack mimariyle geliştirdik.
+Ben frontend kısmını anlatacağım. Arayüzümüz Next.js üzerinde çalışıyor. Ana sayfada kullanıcı ekleme formu, kullanıcı listesi ve özet metrik kartları bulunuyor.
+Kullanıcı deneyiminde sade ama işlevsel bir yapı hedefledik: kullanıcı adı, e-posta ve telefon bilgisi alınabiliyor; oluşturulan kayıtlar anlık olarak listede görünüyor.
+Buradaki temel yaklaşımımız, frontend’i sadece görüntü katmanı olarak tutmak ve iş kurallarını backend’e bırakmak oldu. Böylece sürdürülebilirlik ve bakım kolaylığı sağladık.”
+
+Geçiş cümlesi:
+“Şimdi Emre, bu arayüzün arkasındaki backend mimarisini anlatacak.”
+
+Emre (Backend)
+“Backend tarafında Next.js API Routes kullandık.
+Mimariyi katmanlı kurduk: controller, service, manager, repo, dto, model.
+Controller HTTP isteklerini alıyor, service iş akışını yönetiyor, manager iş kurallarını uyguluyor, repo veritabanı sorgularını çalıştırıyor, dto veri doğruluyor, model ise entity dönüşümünü yapıyor.
+Endpointlerimiz:
+
+GET /api/users
+POST /api/users
+GET /api/users/{id}
+PUT /api/users/{id}
+DELETE /api/users/{id}
+Bu yapı sayesinde kod tekrarını azalttık, DRY prensibini koruduk ve modülerliği artırdık.”
+Geçiş cümlesi:
+“Şimdi İbrahim veritabanı tarafını ve canlı veri akışını gösterecek.”
+
+İbrahim (Database)
+“Veritabanı olarak PostgreSQL kullandık.
+Bağlantı bilgileri .env dosyasında DATABASE_URL ile yönetiliyor. Uygulama pg modülüyle native bağlantı kuruyor; ORM kullanmadık.
+users tablomuzda id, full_name, email, phone, created_at, updated_at alanları var.
+Canlı akışta şunu göstereceğim: yeni kullanıcı eklediğimizde POST isteği backend’e gidiyor, veritabanına yazılıyor, ardından GET ile güncel liste ekrana dönüyor.
+Bu yapı veri bütünlüğü, güvenlik ve ölçeklenebilirlik açısından LocalStorage yaklaşımına göre çok daha güçlü.”
+
+Kapanış cümlesi:
+“Özetle frontend, backend ve veritabanını temiz mimari ile entegre ederek üretime uygun bir temel sistem kurduk.”
+
+4) Videoda Nasıl Anlatın? (Pratik)
+Ekranı 3 parça mantıkla gösterin:
+Tarayıcı (UI)
+Kod editörü (backend katman dosyaları)
+Terminal (API çağrısı/çalışma)
+Konuşurken birbirinize isimle pas verin.
+Her kişi 1 teknik terimi özellikle vurgulasın:
+Mehmet: “separation of concerns”
+Emre: “layered architecture + DRY”
+İbrahim: “transactional persistence / PostgreSQL”
+Son 1 dakikada canlı demo:
+kullanıcı ekle
+listede gör
+sil
+5) “Backend varsa kod kısmını değiştir” için doğru anlatım
+Videoda “kod kısmı”nı artık frontend değil backend katmanları üzerinden anlatın:
+
+controller -> service -> manager -> repo -> database akışını çizerek anlatın.
+Böylece jüriye mimari bilginiz net görünür.
+İstersen bir sonraki mesajda size kelimesi kelimesine ezberlenebilir 3 ayrı kısa metin (her biri ~1 dakika) hazırlayayım.

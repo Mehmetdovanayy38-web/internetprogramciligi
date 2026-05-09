@@ -1,0 +1,57 @@
+﻿CargoLink: Akıllı Şehirlerarası Kurye Platformu — Proje Raporu
+T.C. KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ MUCUR MESLEK YÜKSEKOKULU
+DERS:Mobil Programlama 
+PROJE ADI:CargoLink — Akıllı Şehirlerarası Kurye Platformu
+HAZIRLAYAN:Mehmet Emin Dovanay – Emre Yılmaz – İbrahim Halil Kama
+ÖĞRENCİ NO:245235049 – 245235045 - 245235051
+DANIŞMAN: Barış Sefa Güler
+Kırşehir Mucur – 2026
+
+2. ÖZET
+Bu rapor, şehirlerarası paket taşımacılığını bireysel yolcular aracılığıyla modernize eden "CargoLink" web platformunun geliştirme sürecini belgelemektedir. Proje; HTML5, CSS3, Bootstrap 5 ve JavaScript kullanılarak bir SinglePage Application (SPA) prototipi olarak tasarlanmıştır. Veri yönetimi LocalStorage ile sağlanmış, kullanıcı dostu bir arayüz ve dinamik eşleşme algoritması üzerine odaklanılmıştır.
+3. ABSTRACT
+Thisreportdocumentsthedevelopmentprocess of "CargoLink," a web platform thatmodernizesintercitypackagedeliverythroughindividualtravelers. Theprojectwasdesigned as a SinglePage Application (SPA) prototypeusing HTML5, CSS3, Bootstrap 5, and JavaScript. Data management is providedbyLocalStorage, focusing on a user-friendlyinterfaceand a dynamicmatchingalgorithm.
+
+4. İÇİNDEKİLER
+Giriş
+Projenin Amacı ve Kapsamı
+Kullanılan Teknolojiler
+Sistem Analizi ve Gereksinimler
+Tasarım Süreci (UI/UX)
+15 Haftalık Uygulama Geliştirme Günlüğü
+Test ve Doğrulama
+Karşılaşılan Problemler ve Çözümler
+Sonuç ve Gelecek Çalışmalar
+Kaynakça
+
+5. GİRİŞ
+Geleneksel kargo sistemleri, özellikle acil gönderilerde yüksek maliyet ve esneklik kaybı yaratmaktadır. CargoLink, halihazırda seyahat eden bireylerin araçlarındaki boş alanı değerlendirmeyi hedefleyen bir paylaşım ekonomisi modelidir.
+6. PROJENİN AMACI VE KAPSAMI
+Projenin temel amacı, göndericiler ile kurye adaylarını (gezginleri) bir araya getiren güvenli bir arayüz sunmaktır. Kapsam dahilinde; ilan oluşturma, filtreleme, dashboard yönetimi ve çoklu dil desteği gibi özellikler yer almaktadır.
+7. KULLANILAN TEKNOLOJİLER
+HTML5/CSS3: Semantik yapı ve özgün stil yönetimi.
+Bootstrap 5: Mobil uyumlu grid sistemi.
+JavaScript (ES6+): Mantıksal işlemler ve DOM manipülasyonu.
+LocalStorage: Tarayıcı tabanlı veri saklama.
+Chart.js: Veri görselleştirme.
+
+8. 15 HAFTALIK UYGULAMA GELİŞTİRME GÜNLÜĞÜ
+1. Hafta: Proje Fikrinin Belirlenmesi Lojistik sektöründeki problemler analiz edildi. "Crowdsourceddelivery" konsepti üzerine CargoLink markası oluşturuldu.
+2. Hafta: Gereksinim Analizi Fonksiyonel (ilan verme, arama) ve fonksiyonel olmayan (hız, güvenlik) gereksinimler belirlendi.
+3. Hafta: Site Haritası ve Wireframe Kullanıcı akış şemaları oluşturuldu. Ana sayfa, ilan detayı ve profil sayfalarının düşük sadakatli taslakları çizildi.
+4. Hafta: UI/UX Tasarım Kararları Güven telkin eden lacivert (#1a237e) ve dikkat çeken turuncu (#ff6d00) renk paleti seçildi.
+5. Hafta: Ana Sayfa GeliştirmeBootstrap 5 bileşenleri kullanılarak modern bir herosection ve "Nasıl Çalışır?" bölümü kodlandı.
+6. Hafta: İlan Oluşturma Sayfası JavaScript ile form doğrulama (validation) mekanizması kuruldu. Geçersiz veri girişi engellendi.
+7. Hafta: İlan Listeleme Sistemi Kullanıcıların şehir ve paket boyutuna göre filtreleme yapabileceği dinamik liste yapısı oluşturuldu.
+8. Hafta: LocalStorage Entegrasyonu JSON formatındaki verilerin tarayıcı hafızasına yazılması ve okunması sağlandı. Sayfa yenilendiğinde veriler korunmaktadır.
+9. Hafta: Eşleşme Sistemi Gönderici ve kurye rotalarını karşılaştıran temel bir algoritma geliştirildi.
+10. Hafta: Dashboard Geliştirme Kullanıcının aktif ilanlarını takip edebileceği yönetim paneli kodlandı.
+11. Hafta: Dark/LightMode CSS değişkenleri (CSS Variables) kullanılarak gece modu desteği eklendi.
+12. Hafta: TR/EN Dil Desteği JSON tabanlı sözlük dosyası ile platforma İngilizce dil seçeneği entegre edildi.
+13. Hafta: Responsive Düzenlemeler Medya sorguları (Media Queries) ile tüm cihazlarda (mobil, tablet, desktop) kusursuz görünüm sağlandı.
+14. Hafta: Testler ve Hata DüzeltmeleriLocalStorage üzerindeki "null" dönen veriler ve form hataları debug edildi.
+15. Hafta: Final Düzenlemeler ve Teslim Kodların optimizasyonu yapıldı ve proje dosyaları dökümantasyon ile birleştirildi.
+
+9. SONUÇ VE DEĞERLENDİRME
+CargoLink, 15 haftalık süreç sonunda çalışan bir prototip haline gelmiştir. Bu proje, özellikle JavaScript'in asenkron yapısı ve tarayıcı depolama birimlerinin kullanımı konusunda önemli kazanımlar sağlamıştır.
+
